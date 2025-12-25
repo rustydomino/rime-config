@@ -1,0 +1,29 @@
+patch:
+
+  "engine/translators/+":
+    - table_translator@custom_phrase
+
+  custom_phrase:
+    dictionary: ""
+    user_dict: custom_phrase
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 99
+
+  schema:
+    name: "台灣注音（拼音輸入）"
+    description: "繁體中文（台灣用語），拼音輸入"
+
+  translator:
+    dictionary: luna_pinyin.tw
+    prism: luna_pinyin
+    enable_sentence: true
+    enable_user_dict: true
+    user_dict: ta_phrase_tw
+    opencc_config: TWVariants.json
+
+  switches:
+    - name: ascii_mode
+      reset: 0
+      states: [ 中文, English ]

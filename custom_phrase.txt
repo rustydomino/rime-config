@@ -1,0 +1,67 @@
+# Rime table
+# coding: utf-8
+# no comment
+台灣	taiwan	999
+臺灣	taiwan	1
+台	tai	100
+台北	taibei	999
+# Rime table
+# coding: utf-8
+# no comment
+
+台灣	taiwan	999
+台北	taibei	950
+台北市	taibeishi	900
+台北捷運	taibeijieyun	850
+台中	taizhong	900
+台中市	taizhongshi	850
+台南	tainan	900
+台南市	tainanshi	850
+台東	taidong	850
+台東縣	taidongxian	800
+台東市	taidongshi	780
+台東車站	taidongchezhan	760
+台西	taixi	700
+台西鄉	taixixiang	680
+台西村	taixicun	650
+
+台鐵	taitie	900
+台鐵局	taitieju	850
+台鐵公司	taitiegongsi	820
+台鐵車站	taitiechezhan	800
+台鐵列車	taitielieche	780
+
+台電	taidian	900
+台電公司	taidiangongsi	850
+台水	taishui	850
+台水公司	taishuigongsi	820
+
+台幣	taibi	950
+台幣現金	taibixianjin	900
+台幣匯率	taibihuilv	880
+台幣轉帳	taibizhuanzhang	860
+
+台視	taishi	850
+台視新聞	taishixinwen	820
+台視台語	taishitaiyu	800
+台灣電視台	taiwandianshitai	780
+
+台大	taida	900
+台灣大學	taiwandaxue	850
+台大醫院	taidayiyuan	830
+台大學生	taidaxuesheng	800
+
+台商	taishang	880
+台商投資	taishangtouzi	850
+台資企業	taiziqiye	820
+
+台語	taiyu	950
+台語歌	taiyuge	900
+台語新聞	taiyuxinwen	880
+台語發音	taiyufayin	860
+
+台灣人	taiwanren	950
+台灣用語	taiwanyongyu	900
+台灣習慣	taiwanxiguan	880
+台灣本地	taiwanbendi	860
+

@@ -1,0 +1,9 @@
+# Rime build & runtime
+build/
+*.userdb
+*.kct
+*.bin
+
+# OS junk
+*.swp
+*~

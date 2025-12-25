@@ -1,0 +1,19 @@
+# Rime dictionary
+# encoding: utf-8
+---
+name: ta_phrase_tw
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+
+計程車	jichengche	100
+捷運	jieyun	100
+公車	gongche	90
+電腦	diannao	90
+程式設計	chengshisheji	80
+滑鼠	huashu	80
+筆電	bidian	80
+影印機	yingyinji	70
+便利商店	bianlishangdian	70
+台灣  taiwan  200

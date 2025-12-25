@@ -1,0 +1,13 @@
+{
+  "name": "Traditional Chinese (Taiwan)",
+  "conversion_chain": [
+    {
+      "dict": "STPhrases",
+      "reverse": false
+    },
+    {
+      "dict": "TWVariants",
+      "reverse": false
+    }
+  ]
+}
